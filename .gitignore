@@ -1,2 +1,7 @@
 __pycache__/
 *.py[cod]
+
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
