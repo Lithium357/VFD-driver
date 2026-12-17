@@ -2,6 +2,8 @@
 
 # VFD-driver
 
+All credits for the real implementation go to @willfreyman, i just hacked together a C version (mostly with codex tbf)
+
 micropython driver for those 6 digit 5x7 dot matrix vfd modules. bit bangs the serial so any 3 gpio pins work.
 
 ## supported modules
